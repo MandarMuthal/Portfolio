@@ -45,6 +45,15 @@ export const projects = [
     repo: "https://github.com/Piyushbutle-30/AI-Powered-Customer-Support-System",
   },
   {
+    title: "SwiftCart",
+    icon: "ShoppingBag",
+    gradient: "from-sky-500/40 via-indigo-500/20 to-transparent",
+    description: "An e-commerce web application. EDIT: replace with one or two sentences on what users can do, such as browse products, swap or buy items, or manage listings.",
+    tech: ["Next.js 16", "React 19", "Tailwind CSS 4"], 
+    live: "",
+    repo: "",
+  },
+  {
     title: "ChatApp",
     icon: "MessagesSquare",
     gradient: "from-fuchsia-500/40 via-violet-500/20 to-transparent",
