@@ -47,8 +47,8 @@ export default function Contact() {
 
   return (
     <Section id="contact" title="Let's work together" intro="Have a role, project or question? Send a message and I'll get back to you.">
-      <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
-        <div className="space-y-4">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.4fr]">
+        <div className="min-w-0 space-y-4">
           <div className="glass flex items-center justify-between gap-3 rounded-2xl p-5">
             <a href={`mailto:${profile.email}`} className="flex min-w-0 items-center gap-3 text-white"><Mail className="shrink-0 text-glow" size={20} aria-hidden="true" /><span className="truncate">{profile.email}</span></a>
             <button type="button" onClick={copy} className="btn btn-ghost shrink-0 !px-3 !py-2" aria-label="Copy email address">{copied ? <Check size={16} /> : <Copy size={16} />}{copied ? "Copied" : "Copy"}</button>

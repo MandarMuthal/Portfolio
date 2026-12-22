@@ -36,22 +36,22 @@ export const skills = [
 
 export const projects = [
   {
-    title: "Personal Expense Tracker",
-    icon: "Wallet",
-    gradient: "from-emerald-500/40 via-teal-500/20 to-transparent",
-    description: "Money leaks away when spending isn't tracked. This app lets users record income and expenses, and see where their money goes.",
-    tech: ["React", "Tailwind CSS"], // EDIT: list the technologies you actually used
+    title: "HelpDesk AI",
+    icon: "Headset",
+    gradient: "from-teal-500/40 via-orange-500/20 to-transparent",
+    description: "An AI-powered customer support and complaint management system. Customers raise complaints and track them with a Ticket ID, while admins handle them with AI-suggested categories, priorities and replies, plus a dashboard with analytics.",
+    tech: ["React 19", "Vite", "Tailwind CSS 4", "Spring Boot 4", "MongoDB Atlas", "JWT", "Gemini API"],
     live: "",
-    repo: "",
+    repo: "https://github.com/Piyushbutle-30/AI-Powered-Customer-Support-System",
   },
   {
-    title: "Inventory & Billing System",
-    icon: "Receipt",
-    gradient: "from-sky-500/40 via-indigo-500/20 to-transparent",
-    description: "Small shops often track stock and bills by hand. This system manages products and stock levels, and generates bills for sales.",
-    tech: ["Java", "MySQL"], // EDIT: list the technologies you actually used
-    live: "",
-    repo: "",
+    title: "ChatApp",
+    icon: "MessagesSquare",
+    gradient: "from-fuchsia-500/40 via-violet-500/20 to-transparent",
+    description: "Email and social apps make quick conversations slow. ChatApp is a full-stack real-time messaging app where users can exchange messages instantly.",
+    tech: ["React","Node.js", "Express.js", "MongoDB", "Socket.IO"],
+    live: "", 
+    repo: "https://github.com/MandarMuthal/ChatApp",
   },
   {
     title: "PowerPulse",
@@ -60,7 +60,7 @@ export const projects = [
     description: "Finding the right exercise and seeing how to do it takes too many tabs. PowerPulse lets users browse exercises and watch demonstration videos in one place.",
     tech: ["React", "Tailwind CSS", "Exercise API", "Video API"],
     live: "",
-    repo: "",
+    repo: "https://github.com/MandarMuthal/PowerPulse",
   },
   {
     title: "NutriSavor",

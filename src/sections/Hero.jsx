@@ -18,7 +18,7 @@ function RotatingRole() {
 function CodeCard() {
   const L = ({ n, children }) => <div className="flex gap-4"><span className="select-none text-slate-600">{n}</span><span>{children}</span></div>;
   return (
-    <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.3 }} className="glass relative w-full max-w-md rounded-2xl p-5 font-mono text-[13px] leading-7 shadow-[0_0_80px_-20px_#8b9cff55]">
+    <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.3 }} className="glass relative w-full max-w-md overflow-x-auto rounded-2xl p-5 font-mono text-[12px] leading-7 sm:text-[13px] shadow-[0_0_80px_-20px_#8b9cff55]">
       <div className="mb-4 flex gap-1.5" aria-hidden="true"><i className="h-3 w-3 rounded-full bg-rose-400/80" /><i className="h-3 w-3 rounded-full bg-amber-300/80" /><i className="h-3 w-3 rounded-full bg-emerald-400/80" /></div>
       <L n="1"><span className="text-glow">const</span> developer = {"{"}</L>
       <L n="2">&nbsp;&nbsp;role: <span className="text-aqua">"Full-Stack"</span>,</L>
@@ -36,8 +36,8 @@ export default function Hero() {
       <div className="grid-bg absolute inset-0" aria-hidden="true" />
       <div className="blob absolute -left-24 top-20 h-80 w-80 rounded-full bg-glow/25 blur-[110px]" aria-hidden="true" />
       <div className="blob absolute -right-20 bottom-10 h-72 w-72 rounded-full bg-aqua/15 blur-[110px]" aria-hidden="true" />
-      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-14 lg:grid-cols-[1.2fr_1fr]">
-        <div>
+      <div className="relative mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-14 lg:grid-cols-[1.2fr_1fr]">
+        <div className="min-w-0">
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mb-4 text-mist">Hi, I'm</motion.p>
           <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="grad-text font-display text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-7xl">{profile.name}</motion.h1>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }}>
@@ -52,8 +52,7 @@ export default function Hero() {
             </div>
           </motion.div>
         </div>
-        <div className="flex justify-center lg:justify-end"><CodeCard /></div>
-      </div>
+        <div className="flex min-w-0 justify-center lg:justify-end"><CodeCard /></div>      </div>
     </section>
   );
 }
